@@ -1,0 +1,6 @@
+{
+  "name": "Karat Poly Technic College AI Timetable Generator",
+  "description": "An AI-powered system designed for the ICT Department of Karat Poly Technic College to generate, manage, and print personalized, conflict-free weekly timetables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
